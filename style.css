@@ -1,0 +1,176 @@
+style.css
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3efe8;
+    color: #171717;
+    line-height: 1.6;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+header {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 7% 40px;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url("https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=2000&q=80")
+        center / cover;
+    color: white;
+}
+
+.hero {
+    max-width: 850px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: clamp(4rem, 12vw, 9rem);
+    line-height: 0.9;
+    letter-spacing: -5px;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    margin-bottom: 35px;
+}
+
+button {
+    padding: 15px 32px;
+    border: none;
+    border-radius: 999px;
+    background: white;
+    color: black;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+section {
+    padding: 100px 7%;
+}
+
+section h2 {
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    line-height: 1;
+    margin-bottom: 40px;
+    letter-spacing: -3px;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 25px 0;
+    border-bottom: 1px solid #aaa;
+}
+
+.menu-item h3 {
+    font-size: 1.5rem;
+}
+
+.menu-item p {
+    color: #555;
+    margin-top: 6px;
+}
+
+.menu-item span {
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+#om-oss {
+    background: #171717;
+    color: white;
+}
+
+#om-oss p {
+    max-width: 750px;
+    font-size: 1.25rem;
+}
+
+#kontakt p {
+    margin-bottom: 8px;
+}
+
+footer {
+    padding: 30px 7%;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    nav ul {
+        display: none;
+    }
+
+    .hero h1 {
+        letter-spacing: -3px;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    section {
+        padding: 70px 6%;
+    }
+
+    .menu-item {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
