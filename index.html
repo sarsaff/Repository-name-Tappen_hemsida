@@ -1,99 +1,559 @@
+
 <!DOCTYPE html>
 <html lang="sv">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Tappen – Mackor och cocktails i Göteborg</title>
+    <title>Tappen | Göteborg</title>
 
-    <meta
-        name="description"
-        content="Tappen serverar mackor, cocktails på tapp och bra musik på Rosenlundsgatan 4 i Göteborg."
-    >
+    <meta name="description" content="Egengjorda drinkar på tapp och mackor. Rosenlundsgatan 4, Göteborg.">
 
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <nav>
-        <div class="logo">TAPPEN</div>
+    <!-- NAVIGATION -->
 
-        <ul>
-            <li><a href="#">Hem</a></li>
-            <li><a href="#meny">Meny</a></li>
-            <li><a href="#om-oss">Om oss</a></li>
-            <li><a href="#kontakt">Kontakt</a></li>
-        </ul>
-    </nav>
+    <header class="header">
 
-    <header>
-        <div class="hero">
-            <h1>TAPPEN</h1>
+        <a href="#hem" class="logo">
+            <img src="images/logo.png" alt="Tappen">
+        </a>
 
-            <p>Mackor • Cocktails på tapp • Musik</p>
+        <button class="menu-toggle"
+                aria-label="Öppna meny"
+                aria-expanded="false"
+                aria-controls="navigation">
 
-            <a href="#meny">
-                <button>Se menyn</button>
-            </a>
-        </div>
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <nav class="navigation" id="navigation">
+
+            <a href="#drinkar">Drinkar</a>
+            <a href="#mackor">Mackor</a>
+            <a href="#ovrig-meny">Öl, vin & tilltugg</a>
+            <a href="#om-oss">Om oss</a>
+            <a href="#hitta-hit">Hitta hit</a>
+
+        </nav>
+
     </header>
 
-    <section id="meny">
-        <h2>Meny</h2>
 
-        <div class="menu-item">
-            <div>
-                <h3>Italian</h3>
-                <p>Kalkon, salami, ost, tomat, sallad, rödlök och majonnäs.</p>
+    <main>
+
+        <!-- STARTSIDAN -->
+
+        <section class="hero" id="hem">
+
+            <div class="hero-content">
+
+                <img src="images/logo.png"
+                     alt="Tappen"
+                     class="hero-logo">
+
+                <span class="eyebrow">
+                    ROSENLUNDSGATAN 4 — GÖTEBORG
+                </span>
+
+                <h1>Drinkar. Mackor. Skönt häng.</h1>
+
+                <p>
+                    Egengjorda drinkar direkt från tapp,
+                    alltid under hundralappen.
+                </p>
+
+                <a href="#drinkar" class="button">
+                    Se menyn ↓
+                </a>
+
             </div>
 
-            <span>119 kr</span>
-        </div>
+        </section>
 
-        <div class="menu-item">
-            <div>
-                <h3>Caesar</h3>
-                <p>Kyckling, parmesan, romansallad och caesardressing.</p>
+
+        <!-- RULLANDE TEXT -->
+
+        <div class="marquee">
+
+            <div class="marquee-track">
+
+                <span>
+                    DRINKAR PÅ TAPP ✳ MACKOR ✳ SKÖNT HÄNG ✳
+                    DRINKAR PÅ TAPP ✳ MACKOR ✳ SKÖNT HÄNG ✳
+                    DRINKAR PÅ TAPP ✳ MACKOR ✳ SKÖNT HÄNG ✳
+                </span>
+
+                <span aria-hidden="true">
+                    DRINKAR PÅ TAPP ✳ MACKOR ✳ SKÖNT HÄNG ✳
+                    DRINKAR PÅ TAPP ✳ MACKOR ✳ SKÖNT HÄNG ✳
+                    DRINKAR PÅ TAPP ✳ MACKOR ✳ SKÖNT HÄNG ✳
+                </span>
+
             </div>
 
-            <span>119 kr</span>
         </div>
-    </section>
 
-    <section id="om-oss">
-        <h2>Om oss</h2>
 
-        <p>
-            Tappen kombinerar generösa mackor, cocktails på tapp och bra musik
-            i en avslappnad miljö mitt i Göteborg.
-        </p>
-    </section>
+        <!-- DRINKAR -->
 
-    <section id="kontakt">
-        <h2>Kontakt</h2>
+        <section class="section food-menu" id="drinkar">
 
-        <p>Rosenlundsgatan 4, Göteborg</p>
-        <p>E-post: hej@tappen.se</p>
-    </section>
-    <section id="oppettider">
-        <h2>Öppettider</h2>
-    
-        <div class="opening-hours">
-            <p><span>Måndag: </span><span>11.00–14.00</span></p>
-            <p><span>Tisdag: </span><span>11.00–14.00</span></p>
-            <p><span>Onsdag: </span><span>11.00–22.00</span></p>
-            <p><span>Torsdag: </span><span>11.00–14.00</span></p>
-            <p><span>Fredag: </span><span>11.00–00.00</span></p>
-            <p><span>Lördag: </span><span>12.00–00.00</span></p>
-            <p><span>Söndag: </span><span>Stängt</span></p>
+            <div class="section-heading">
+
+                <h2>Drinkar</h2>
+
+                <p>Egengjorda drinkar direkt från tapp.</p>
+
+                <div class="menu-big-price">95:-</div>
+
+            </div>
+
+            <div class="menu-items">
+
+                <article class="menu-item">
+
+                    <h3>Tompa</h3>
+
+                    <p>Gin, citron & sodavatten.</p>
+
+                    <span class="item-price">95:-</span>
+
+                </article>
+
+
+                <article class="menu-item">
+
+                    <h3>Basil Smash</h3>
+
+                    <p>
+                        Gin, thaibasilika, lime & kokosskum.
+                    </p>
+
+                    <span class="item-price">95:-</span>
+
+                </article>
+
+
+                <article class="menu-item">
+
+                    <h3>Amaretto Sour</h3>
+
+                    <p>
+                        Amaretto, bourbon, citron & mandelskum.
+                    </p>
+
+                    <span class="item-price">95:-</span>
+
+                </article>
+
+
+                <article class="menu-item">
+
+                    <h3>Espresso Martini</h3>
+
+                    <p>Vodka, kaffe & cold foam.</p>
+
+                    <span class="item-price">95:-</span>
+
+                </article>
+
+
+                <article class="menu-item">
+
+                    <h3>Spicy Margarita</h3>
+
+                    <p>
+                        Tequila, lime, triple sec & jalapeño.
+                    </p>
+
+                    <span class="item-price">95:-</span>
+
+                </article>
+
+
+                <article class="menu-item">
+
+                    <h3>Yuzu Elderflower</h3>
+
+                    <p>
+                        Yuzu, vaniljvodka & fläderlikör.
+                    </p>
+
+                    <span class="item-price">95:-</span>
+
+                </article>
+
+            </div>
+
+
+            <!-- DRINKBILD -->
+
+            <div class="image-banner">
+
+                <img src="images/drinks.jpg"
+                     alt="Drinkar på Tappen"
+                     loading="lazy">
+
+            </div>
+
+        </section>
+
+
+        <!-- MACKOR -->
+
+        <section class="section food-menu" id="mackor">
+
+            <div class="section-heading">
+
+                <h2>Mackor</h2>
+
+                <p>
+                    Serveras fram till kl. 22
+                    eller tidigare stängning.
+                </p>
+
+            </div>
+
+
+            <div class="menu-items">
+
+                <article class="menu-item">
+
+                    <h3>Mortadella</h3>
+
+                    <p>
+                        Barbaribröd, mortadella, burrata,
+                        pesto, soltorkade tomater, ruccola,
+                        parmesan & balsamico.
+                    </p>
+
+                    <span class="item-price">139:-</span>
+
+                </article>
+
+
+                <article class="menu-item">
+
+                    <h3>Shroom</h3>
+
+                    <p>
+                        Briochebröd, gochujangmajonnäs,
+                        picklad rödkål, picklad morot,
+                        sojamarinerade champinjoner med honung
+                        & rostad lök.
+                    </p>
+
+                    <span class="item-price">119:-</span>
+
+                </article>
+
+
+                <article class="menu-item">
+
+                    <h3>Julius</h3>
+
+                    <p>
+                        Barbaribröd, caesardressing,
+                        kyckling, parmesan, bacon
+                        & romansallad.
+                    </p>
+
+                    <span class="item-price">129:-</span>
+
+                </article>
+
+
+                <article class="menu-item">
+
+                    <h3>Ägg n Bacon</h3>
+
+                    <p>
+                        Ägg, bacon, cheddar & spicy aioli.
+                    </p>
+
+                    <span class="item-price">119:-</span>
+
+                </article>
+
+
+                <!-- GÄSTMACKA -->
+
+                <article class="guest-sandwich">
+
+                    <span class="eyebrow">
+                        ✳ GÄSTMACKA ✳
+                    </span>
+
+                    <h3>Greken</h3>
+
+                    <p>
+                        Kycklinggyros, fetaostkräm,
+                        sallad, tomat, rödlök,
+                        pommes & fefferoni.
+                    </p>
+
+                    <span class="item-price">129:-</span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ÖL, VIN OCH TILLTUGG -->
+
+        <section class="section food-menu" id="ovrig-meny">
+
+            <div class="section-heading">
+
+                <h2>Något mer?</h2>
+
+            </div>
+
+
+            <div class="extras-grid">
+
+                <div class="extras-category">
+
+                    <h3>Öl, vin & läsk</h3>
+
+                    <div class="extras-item">
+                        <span>Peroni</span>
+                        <strong>79:-</strong>
+                    </div>
+
+                    <div class="extras-item">
+                        <span>Asahi</span>
+                        <strong>79:-</strong>
+                    </div>
+
+                    <div class="extras-item">
+                        <span>Vin</span>
+                        <strong>95:-</strong>
+                    </div>
+
+                    <div class="extras-item">
+                        <span>Alkoholfri Peroni</span>
+                        <strong>50:-</strong>
+                    </div>
+
+                    <div class="extras-item">
+                        <span>Läsk</span>
+                        <strong>30:-</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="extras-category">
+
+                    <h3>Tilltugg</h3>
+
+                    <div class="extras-item">
+                        <span>Nötter</span>
+                        <strong>45:-</strong>
+                    </div>
+
+                    <div class="extras-item">
+                        <span>Chips</span>
+                        <strong>40:-</strong>
+                    </div>
+
+                    <div class="extras-item">
+                        <span>Oliver</span>
+                        <strong>30:-</strong>
+                    </div>
+
+                    <div class="extras-item">
+                        <span>Vispad feta med honung</span>
+                        <strong>90:-</strong>
+                    </div>
+
+                    <div class="extras-item">
+                        <span>
+                            Vispad chèvre med
+                            fikonmarmelad & bröd
+                        </span>
+                        <strong>90:-</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <p class="allergy-note">
+                Har du någon allergi? Fråga gärna vår personal.
+            </p>
+
+        </section>
+
+
+        <!-- OM OSS -->
+
+        <section class="section about-preview" id="om-oss">
+
+            <div class="about-content">
+
+                <h2>Om Tappen</h2>
+
+                <p>
+                    Egengjorda drinkar direkt från tapp,
+                    alltid under hundralappen.
+                </p>
+
+                <p>
+                    Vi håller menyn liten och lägger istället
+                    fokus på kvalitet och riktigt goda smaker.
+                </p>
+
+                <p>
+                    Kom förbi på en lunch, en AW med kollegorna
+                    eller en kväll med dina vänner.
+                </p>
+
+                <p>
+                    <strong>Välkomna till Tappen!</strong>
+                </p>
+
+
+                <!-- KONTAKT -->
+
+                <div class="contact">
+
+                    <h3>Kontakt</h3>
+
+                    <a href="mailto:tappengoteborg@gmail.com">
+                        tappengoteborg@gmail.com
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- HITTA HIT -->
+
+        <section class="section visit" id="hitta-hit">
+
+            <div class="visit-content">
+
+                <h2>Hitta hit</h2>
+
+                <p>
+                    Rosenlundsgatan 4<br>
+                    Göteborg
+                </p>
+
+                <a href="https://www.google.com/maps/search/?api=1&query=Rosenlundsgatan+4+Göteborg"
+                   target="_blank"
+                   rel="noopener"
+                   class="button">
+
+                    Visa på karta ↗
+
+                </a>
+
+            </div>
+
+
+            <!-- ÖPPETTIDER -->
+
+            <div class="opening-hours">
+
+                <h3>Öppettider</h3>
+
+                <div class="hours-row">
+                    <span>Måndag</span>
+                    <span>11–15</span>
+                </div>
+
+                <div class="hours-row">
+                    <span>Tisdag</span>
+                    <span>11–15</span>
+                </div>
+
+                <div class="hours-row">
+                    <span>Onsdag</span>
+                    <span>11–22</span>
+                </div>
+
+                <div class="hours-row">
+                    <span>Torsdag</span>
+                    <span>11–15</span>
+                </div>
+
+                <div class="hours-row">
+                    <span>Fredag</span>
+                    <span>11–00</span>
+                </div>
+
+                <div class="hours-row">
+                    <span>Lördag</span>
+                    <span>12–00</span>
+                </div>
+
+                <div class="hours-row">
+                    <span>Söndag</span>
+                    <span>Stängt</span>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <p>Rosenlundsgatan 4, Göteborg</p>
+
+            <a href="mailto:tappengoteborg@gmail.com">
+                tappengoteborg@gmail.com
+            </a>
+
+            <a href="#hem">Till toppen ↑</a>
+
         </div>
-    </section>
 
-    <footer>
-        <p>© <span id="year"></span> Tappen</p>
+        <a href="#hem">
+
+            <img src="images/logo.png"
+                 alt="Tappen"
+                 class="footer-logo">
+
+        </a>
+
+        <div class="footer-bottom">
+
+            <p>© Tappen</p>
+
+            <p>Drinkar. Mackor. Skönt häng.</p>
+
+        </div>
+
     </footer>
 
-    <script src="script.js"></script>
 </body>
 </html>
